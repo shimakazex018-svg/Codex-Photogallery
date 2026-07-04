@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Runtime data and generated media
+data/
+photos/
+*.log
+server.out.log
+server.err.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
